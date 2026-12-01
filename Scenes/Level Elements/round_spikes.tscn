@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d2fk4pyyey6bv"]
+
+[ext_resource type="Texture2D" uid="uid://by6tnfb4515q6" path="res://Assets/Level Elements/Hazards/Spikes_round.png" id="1_k5cnl"]
+[ext_resource type="Script" uid="uid://cvgaxxa583ati" path="res://Scripts/damage_dealer.gd" id="1_pk571"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pk571"]
+
+[node name="RoundSpikes" type="Area2D" unique_id=1556184064 groups=["attack_area", "bouncing_object", "movable_object"]]
+script = ExtResource("1_pk571")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1529019991]
+shape = SubResource("CircleShape2D_pk571")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1673609837]
+texture = ExtResource("1_k5cnl")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

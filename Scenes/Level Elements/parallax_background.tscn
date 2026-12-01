@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cn8qusvp0tmi2"]
 
-[ext_resource type="Texture2D" uid="uid://bgl1rx6mph1ew" path="res://Assets/Level Elements/Background_rotated.png" id="1_0fo66"]
+[ext_resource type="Texture2D" uid="uid://bgl1rx6mph1ew" path="res://Assets/Level Elements/Visuals/Background_rotated.png" id="1_0fo66"]
 
 [node name="Node2D" type="Node2D" unique_id=1264724766]
 

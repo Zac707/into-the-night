@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx1vapgbmhujc"
-path="res://.godot/imported/lantern_2.png-4749647758ba5678e4f8dc6cd5721f2b.ctex"
+uid="uid://ciqd38oja3m03"
+path="res://.godot/imported/Pulley_connection.png-2faec765c680467afd4b217c72ff0172.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/lantern_2.png"
-dest_files=["res://.godot/imported/lantern_2.png-4749647758ba5678e4f8dc6cd5721f2b.ctex"]
+source_file="res://Assets/Level Elements/Visuals/Pulley_connection.png"
+dest_files=["res://.godot/imported/Pulley_connection.png-2faec765c680467afd4b217c72ff0172.ctex"]
 
 [params]
 

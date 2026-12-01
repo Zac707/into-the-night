@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://p3s1aglqfwhk"]
+
+[ext_resource type="Script" uid="uid://cvgaxxa583ati" path="res://Scripts/damage_dealer.gd" id="1_stghb"]
+[ext_resource type="Texture2D" uid="uid://0iomm4oxdvcd" path="res://Assets/Level Elements/Hazards/Spikes.png" id="2_0bgqd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vd03f"]
+size = Vector2(14, 15)
+
+[node name="Area2D" type="Area2D" unique_id=783618337 groups=["attack_area", "bouncing_object"]]
+script = ExtResource("1_stghb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2005135763]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_vd03f")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=671559848]
+texture = ExtResource("2_0bgqd")

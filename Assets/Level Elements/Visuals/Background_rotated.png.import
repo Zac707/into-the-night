@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1x0nh4tdyb4m"
-path="res://.godot/imported/Platform_support_left.png-e052b2cce24b682f146fd60c7d122257.ctex"
+uid="uid://bgl1rx6mph1ew"
+path="res://.godot/imported/Background_rotated.png-399f4762e5687084e2f3fed095e0e3f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/Platform_support_left.png"
-dest_files=["res://.godot/imported/Platform_support_left.png-e052b2cce24b682f146fd60c7d122257.ctex"]
+source_file="res://Assets/Level Elements/Visuals/Background_rotated.png"
+dest_files=["res://.godot/imported/Background_rotated.png-399f4762e5687084e2f3fed095e0e3f4.ctex"]
 
 [params]
 

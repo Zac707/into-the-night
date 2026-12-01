@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://emdrkjvo68a2"
-path="res://.godot/imported/healing_orb.png-6584a3835ad08439331a82dacf6bafe7.ctex"
+uid="uid://b3c58kbsaa2md"
+path="res://.godot/imported/tileset-version-2.png-d07b434a2b442971b805ba7364eb4168.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/healing_orb.png"
-dest_files=["res://.godot/imported/healing_orb.png-6584a3835ad08439331a82dacf6bafe7.ctex"]
+source_file="res://Assets/Level Elements/Interactables/tileset-version-2.png"
+dest_files=["res://.godot/imported/tileset-version-2.png-d07b434a2b442971b805ba7364eb4168.ctex"]
 
 [params]
 

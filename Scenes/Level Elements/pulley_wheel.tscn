@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cmaymw2ux7mwa"]
+
+[ext_resource type="Texture2D" uid="uid://bloebd1mxh3an" path="res://Assets/Level Elements/Visuals/Pulley_wheel-Sheet.png" id="1_srpoi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xydww"]
+atlas = ExtResource("1_srpoi")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xo5ne"]
+atlas = ExtResource("1_srpoi")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qtcn6"]
+atlas = ExtResource("1_srpoi")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xydww"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xydww")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xo5ne")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qtcn6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="PulleyWheel" type="AnimatedSprite2D" unique_id=1873610544]
+sprite_frames = SubResource("SpriteFrames_xydww")
+autoplay = "default"
+frame_progress = 0.59281886

@@ -15,6 +15,8 @@
 [ext_resource type="Script" uid="uid://dh0ss2478cckn" path="res://Scripts/respawn_point.gd" id="13_tnimv"]
 [ext_resource type="PackedScene" uid="uid://ch6kx6u3wylj2" path="res://Scenes/Level Elements/vase.tscn" id="14_tnimv"]
 [ext_resource type="PackedScene" uid="uid://by03lv4rsdh0p" path="res://Scenes/Level Elements/star.tscn" id="15_4qg1e"]
+[ext_resource type="PackedScene" uid="uid://cc0wrwoi4sj3l" path="res://Scenes/Level Elements/pulley.tscn" id="16_dhrl2"]
+[ext_resource type="PackedScene" uid="uid://d2fk4pyyey6bv" path="res://Scenes/Level Elements/round_spikes.tscn" id="17_i0miu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_coq8p"]
 texture = ExtResource("3_sasra")
@@ -683,6 +685,12 @@ shape = SubResource("RectangleShape2D_040rt")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1218008076]
 texture = ExtResource("3_sasra")
+
+[node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
+position = Vector2(-406, -123)
+
+[node name="RoundSpikes" parent="Pulley" unique_id=1556184064 instance=ExtResource("17_i0miu")]
+position = Vector2(36, 30)
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]

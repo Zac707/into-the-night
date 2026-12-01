@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ellb3hits3lk"]
 
-[ext_resource type="Texture2D" uid="uid://puqu5ik8oygi" path="res://Assets/Level Elements/lantern_3-Sheet.png" id="1_q5ajm"]
+[ext_resource type="Texture2D" uid="uid://puqu5ik8oygi" path="res://Assets/Outdated/lantern_3-Sheet.png" id="1_q5ajm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q5ajm"]
 size = Vector2(10, 14)

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnxwumu65yu50"
-path="res://.godot/imported/moving_platform_center.png-cd6143641c13e734bb524f055f851a15.ctex"
+uid="uid://ndreiopjmt6w"
+path="res://.godot/imported/Vase.png-f6eb44e0ea56b1f765eb9a209669e09e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/moving_platform_center.png"
-dest_files=["res://.godot/imported/moving_platform_center.png-cd6143641c13e734bb524f055f851a15.ctex"]
+source_file="res://Assets/Level Elements/Interactables/Vase.png"
+dest_files=["res://.godot/imported/Vase.png-f6eb44e0ea56b1f765eb9a209669e09e.ctex"]
 
 [params]
 

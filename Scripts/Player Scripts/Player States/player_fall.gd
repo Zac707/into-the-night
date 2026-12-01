@@ -24,6 +24,7 @@ func enter():
 func exit():
 	transition_time = 0.00
 	jump_buffer_timer = 0.0
+	player.slow_fall_active = false
 
 
 func update(_delta: float):
@@ -34,6 +35,12 @@ func update(_delta: float):
 		jump_buffer_timer = jump_buffer_duration
 	elif jump_buffer_timer > 0.0:
 		jump_buffer_timer -= _delta
+	
+	if Input.is_action_pressed("jump"):
+		player.slow_fall_active = true
+	
+	if Input.is_action_just_released("jump"):
+		player.slow_fall_active = false
 	
 	evaluate_transitions()
 

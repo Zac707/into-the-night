@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ndreiopjmt6w"
-path="res://.godot/imported/Vase.png-0b5adc7afa4d4756e4be4bf795e612f5.ctex"
+uid="uid://bejsiqak3p4x"
+path="res://.godot/imported/grapple_point_loaded.png-943530a1ba7172ffaceb571c206e1e9f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/Vase.png"
-dest_files=["res://.godot/imported/Vase.png-0b5adc7afa4d4756e4be4bf795e612f5.ctex"]
+source_file="res://Assets/Level Elements/Interactables/grapple_point_loaded.png"
+dest_files=["res://.godot/imported/grapple_point_loaded.png-943530a1ba7172ffaceb571c206e1e9f.ctex"]
 
 [params]
 

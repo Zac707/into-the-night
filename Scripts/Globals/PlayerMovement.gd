@@ -7,7 +7,12 @@ func get_gravity(player: CharacterBody2D) -> float:
 	elif player.wallcling_active == true:
 		return player.walljump_gravity
 	else:
-		return player.jump_gravity if player.velocity.y < 0.0 else player.fall_gravity
+		if player.velocity.y < 0.0:
+			return player.jump_gravity  
+		elif player.slow_fall_active == false:
+			return player.fall_gravity
+		else:
+			return player.fall_gravity_slowed
 
 
 func apply_gravity(player: CharacterBody2D, delta: float) -> void:

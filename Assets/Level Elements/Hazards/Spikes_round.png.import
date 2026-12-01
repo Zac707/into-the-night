@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3xsxh0qgra6g"
-path="res://.godot/imported/moving_platform_corner.png-8a394a00e2b655e3907dad32b3a7eda4.ctex"
+uid="uid://by6tnfb4515q6"
+path="res://.godot/imported/Spikes_round.png-87104e544a42338f89cb24033706abd1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/moving_platform_corner.png"
-dest_files=["res://.godot/imported/moving_platform_corner.png-8a394a00e2b655e3907dad32b3a7eda4.ctex"]
+source_file="res://Assets/Level Elements/Hazards/Spikes_round.png"
+dest_files=["res://.godot/imported/Spikes_round.png-87104e544a42338f89cb24033706abd1.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwmb40it8s5rl"
-path="res://.godot/imported/Platform_corner_right.png-d2c12d0d10d28173be3b1da408493f2e.ctex"
+uid="uid://d0hcxo4q7xa67"
+path="res://.godot/imported/Platform_corner_left.png-d8338d119bb9beefdb44f6b178929b58.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/Platform_corner_right.png"
-dest_files=["res://.godot/imported/Platform_corner_right.png-d2c12d0d10d28173be3b1da408493f2e.ctex"]
+source_file="res://Assets/Level Elements/Visuals/Platform_corner_left.png"
+dest_files=["res://.godot/imported/Platform_corner_left.png-d8338d119bb9beefdb44f6b178929b58.ctex"]
 
 [params]
 

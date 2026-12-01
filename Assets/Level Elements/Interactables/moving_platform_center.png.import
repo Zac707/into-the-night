@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bejsiqak3p4x"
-path="res://.godot/imported/grapple_point_loaded.png-2f33d2c2d2377a7e4df74f9bd90bd754.ctex"
+uid="uid://bnxwumu65yu50"
+path="res://.godot/imported/moving_platform_center.png-0d5c3733fc522d4f79ebfab9e4704254.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/grapple_point_loaded.png"
-dest_files=["res://.godot/imported/grapple_point_loaded.png-2f33d2c2d2377a7e4df74f9bd90bd754.ctex"]
+source_file="res://Assets/Level Elements/Interactables/moving_platform_center.png"
+dest_files=["res://.godot/imported/moving_platform_center.png-0d5c3733fc522d4f79ebfab9e4704254.ctex"]
 
 [params]
 

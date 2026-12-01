@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://dl073me6qxhpr"]
 
-[ext_resource type="Texture2D" uid="uid://bwji4tfiipji3" path="res://Assets/Level Elements/tileset.png" id="1_fu4at"]
+[ext_resource type="Texture2D" uid="uid://bwji4tfiipji3" path="res://Assets/Outdated/tileset.png" id="1_fu4at"]
 [ext_resource type="PackedScene" uid="uid://ellb3hits3lk" path="res://Scenes/Level Elements/lantern.tscn" id="2_aqlmp"]
 [ext_resource type="PackedScene" uid="uid://bpywgmqlvm3f0" path="res://Scenes/Level Elements/lican.tscn" id="3_8tugf"]
-[ext_resource type="Texture2D" uid="uid://b3c58kbsaa2md" path="res://Assets/Level Elements/tileset-version-2.png" id="3_aqlmp"]
+[ext_resource type="Texture2D" uid="uid://b3c58kbsaa2md" path="res://Assets/Level Elements/Interactables/tileset-version-2.png" id="3_aqlmp"]
 [ext_resource type="PackedScene" uid="uid://cu1j6cnxfvtdw" path="res://Scenes/Level Elements/pass_through_platform.tscn" id="5_1rnkg"]
 [ext_resource type="PackedScene" uid="uid://bd4n38raood3" path="res://Scenes/Enemies/swordhead.tscn" id="5_ffwbm"]
 [ext_resource type="PackedScene" uid="uid://br6g7nsnagpqo" path="res://Scenes/GUI/UI.tscn" id="5_m3o2c"]

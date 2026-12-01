@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://puqu5ik8oygi"
-path="res://.godot/imported/lantern_3-Sheet.png-48b3540d02bd3fcb1f88e1227d1c1fdc.ctex"
+uid="uid://emdrkjvo68a2"
+path="res://.godot/imported/healing_orb.png-31ecd73ca723c17a73397c7d5b6ee610.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/lantern_3-Sheet.png"
-dest_files=["res://.godot/imported/lantern_3-Sheet.png-48b3540d02bd3fcb1f88e1227d1c1fdc.ctex"]
+source_file="res://Assets/Level Elements/Collectibles/healing_orb.png"
+dest_files=["res://.godot/imported/healing_orb.png-31ecd73ca723c17a73397c7d5b6ee610.ctex"]
 
 [params]
 

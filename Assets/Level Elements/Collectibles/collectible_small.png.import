@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6s0knkljpnas"
-path="res://.godot/imported/Bic_Lican-Sheet.png-3c3040cb73fc0297f9abbf1bba99004e.ctex"
+uid="uid://cecfpm2lc4v6i"
+path="res://.godot/imported/collectible_small.png-c2cf042010a1b25912637f73dfd8aa50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/Bic_Lican-Sheet.png"
-dest_files=["res://.godot/imported/Bic_Lican-Sheet.png-3c3040cb73fc0297f9abbf1bba99004e.ctex"]
+source_file="res://Assets/Level Elements/Collectibles/collectible_small.png"
+dest_files=["res://.godot/imported/collectible_small.png-c2cf042010a1b25912637f73dfd8aa50.ctex"]
 
 [params]
 

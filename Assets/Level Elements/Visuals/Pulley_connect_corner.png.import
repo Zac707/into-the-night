@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://522wrf56tjtq"
-path="res://.godot/imported/Background.png-8beba03c7f4eed11a7c86536cf4b5dd8.ctex"
+uid="uid://tt5xnqb01k08"
+path="res://.godot/imported/Pulley_connect_corner.png-cbae84a9dd5150b4c7d4c68af1731aac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/Background.png"
-dest_files=["res://.godot/imported/Background.png-8beba03c7f4eed11a7c86536cf4b5dd8.ctex"]
+source_file="res://Assets/Level Elements/Visuals/Pulley_connect_corner.png"
+dest_files=["res://.godot/imported/Pulley_connect_corner.png-cbae84a9dd5150b4c7d4c68af1731aac.ctex"]
 
 [params]
 

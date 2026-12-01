@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dixrg1cwx1a7u"
-path="res://.godot/imported/base_platform.png-5a7f1e37aa5d30b5773ff81cd155b1ad.ctex"
+uid="uid://c2mhhpc8uiicf"
+path="res://.godot/imported/moving_platform_corner2.png-6f6c0df13b6976660a69802fd32e8fee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/base_platform.png"
-dest_files=["res://.godot/imported/base_platform.png-5a7f1e37aa5d30b5773ff81cd155b1ad.ctex"]
+source_file="res://Assets/Level Elements/Interactables/moving_platform_corner2.png"
+dest_files=["res://.godot/imported/moving_platform_corner2.png-6f6c0df13b6976660a69802fd32e8fee.ctex"]
 
 [params]
 

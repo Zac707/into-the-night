@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cc0wrwoi4sj3l"]
+
+[ext_resource type="Script" uid="uid://ckjmixfcj5slu" path="res://Scripts/pulley.gd" id="1_rv4dv"]
+[ext_resource type="Texture2D" uid="uid://ciqd38oja3m03" path="res://Assets/Level Elements/Visuals/Pulley_connection.png" id="2_g144a"]
+[ext_resource type="Script" uid="uid://cwgha3ro00hbo" path="res://Scripts/pulley_visual.gd" id="2_mfbpm"]
+[ext_resource type="PackedScene" uid="uid://cmaymw2ux7mwa" path="res://Scenes/Level Elements/pulley_wheel.tscn" id="4_o4fr4"]
+
+[sub_resource type="Curve2D" id="Curve2D_mfbpm"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 36, 30, 0, 0, 0, 0, 88, 30, 0, 0, 0, 0, 88, 64, 0, 0, 0, 0, 141, 64)
+}
+point_count = 4
+
+[node name="Pulley" type="Path2D" unique_id=931984932 node_paths=PackedStringArray("follow", "remote_transform")]
+curve = SubResource("Curve2D_mfbpm")
+script = ExtResource("1_rv4dv")
+follow = NodePath("PathFollow2D")
+remote_transform = NodePath("")
+
+[node name="PulleyVisual" type="Line2D" parent="." unique_id=1398553495 node_paths=PackedStringArray("path")]
+points = PackedVector2Array(36, 30, 88, 30, 88, 64, 141, 64)
+width = 16.0
+texture = ExtResource("2_g144a")
+texture_mode = 1
+script = ExtResource("2_mfbpm")
+path = NodePath("..")
+wheel = ExtResource("4_o4fr4")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="." unique_id=1793025430]
+position = Vector2(36, 30)

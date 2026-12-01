@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwji4tfiipji3"
-path="res://.godot/imported/tileset.png-1c41dfd4f9e79e3a7d3fccec3594f4cf.ctex"
+uid="uid://bloebd1mxh3an"
+path="res://.godot/imported/Pulley_wheel-Sheet.png-7b11e858b80a4da473b4b93147204cd1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Level Elements/tileset.png"
-dest_files=["res://.godot/imported/tileset.png-1c41dfd4f9e79e3a7d3fccec3594f4cf.ctex"]
+source_file="res://Assets/Level Elements/Visuals/Pulley_wheel-Sheet.png"
+dest_files=["res://.godot/imported/Pulley_wheel-Sheet.png-7b11e858b80a4da473b4b93147204cd1.ctex"]
 
 [params]
 
