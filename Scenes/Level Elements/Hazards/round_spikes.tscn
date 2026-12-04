@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d2fk4pyyey6bv"]
 
 [ext_resource type="Texture2D" uid="uid://by6tnfb4515q6" path="res://Assets/Level Elements/Hazards/Spikes_round.png" id="1_k5cnl"]
-[ext_resource type="Script" uid="uid://cvgaxxa583ati" path="res://Scripts/damage_dealer.gd" id="1_pk571"]
+[ext_resource type="Script" uid="uid://cvgaxxa583ati" path="res://Scripts/Level Elements Scripts/Hazards Scripts/damage_dealer.gd" id="1_pk571"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_pk571"]
 

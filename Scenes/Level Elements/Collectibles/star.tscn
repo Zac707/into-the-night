@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://by03lv4rsdh0p"]
 
-[ext_resource type="Script" path="res://Scripts/star.gd" id="1_c0kux"]
+[ext_resource type="Script" uid="uid://bljgkbol7nxe2" path="res://Scripts/Level Elements Scripts/Collectibles Scripts/star.gd" id="1_c0kux"]
 [ext_resource type="Texture2D" uid="uid://c6s0knkljpnas" path="res://Assets/Level Elements/Collectibles/Bic_Lican-Sheet.png" id="2_mq05y"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_f23li"]

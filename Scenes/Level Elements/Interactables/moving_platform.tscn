@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://40reoxnv1b7e"]
 
-[ext_resource type="Script" uid="uid://40h48uw03lv3" path="res://Scripts/moving_platform.gd" id="1_c52qt"]
-[ext_resource type="Script" uid="uid://d3nbgs34utw0a" path="res://Scripts/moving_platform_path.gd" id="1_haj8b"]
+[ext_resource type="Script" uid="uid://40h48uw03lv3" path="res://Scripts/Level Elements Scripts/Interactables Scripts/moving_platform.gd" id="1_c52qt"]
+[ext_resource type="Script" uid="uid://d3nbgs34utw0a" path="res://Scripts/Level Elements Scripts/Interactables Scripts/moving_platform_path.gd" id="1_haj8b"]
 [ext_resource type="Texture2D" uid="uid://c2mhhpc8uiicf" path="res://Assets/Level Elements/Interactables/moving_platform_corner2.png" id="2_haj8b"]
 [ext_resource type="Texture2D" uid="uid://bnxwumu65yu50" path="res://Assets/Level Elements/Interactables/moving_platform_center.png" id="3_lejg3"]
 [ext_resource type="Texture2D" uid="uid://d3xsxh0qgra6g" path="res://Assets/Level Elements/Interactables/moving_platform_corner.png" id="4_j6rmo"]

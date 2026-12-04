@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d2kdd8hejxmjd"]
 
-[ext_resource type="Shader" uid="uid://uj5pru8gaaa1" path="res://Scripts/no_invincibility_hurt.gdshader" id="1_4icga"]
+[ext_resource type="Shader" uid="uid://uj5pru8gaaa1" path="res://Scripts/Shaders/no_invincibility_hurt.gdshader" id="1_4icga"]
 [ext_resource type="Script" uid="uid://bde1r6u1o5s67" path="res://Scripts/Enemy Scripts/Gargoyle/gargoyle_path.gd" id="1_056dp"]
 [ext_resource type="Texture2D" uid="uid://bjennvcwyd6ix" path="res://Assets/Enemies/gargoyle_flying-Sheet.png" id="2_056dp"]
 [ext_resource type="Script" uid="uid://djdnqyd4ogog1" path="res://Scripts/Enemy Scripts/Gargoyle/gargoyle.gd" id="2_dpoyj"]

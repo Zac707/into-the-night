@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://bbaor6y0et8wj"]
+
+[ext_resource type="Script" uid="uid://dlkwv4q7ndxt2" path="res://Scripts/Level Elements Scripts/Interactables Scripts/timed_platform.gd" id="1_0wi40"]
+[ext_resource type="Texture2D" uid="uid://c6yf4w451mi68" path="res://Assets/Level Elements/Interactables/timed_platform-Sheet.png" id="2_3vag8"]
+[ext_resource type="Script" uid="uid://cg8tcr0pudxw2" path="res://Scripts/Level Elements Scripts/Interactables Scripts/timed_platform_player_detection.gd" id="3_fqnns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvkxp"]
+size = Vector2(16, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bmtx4"]
+atlas = ExtResource("2_3vag8")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0s480"]
+atlas = ExtResource("2_3vag8")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_se8l3"]
+atlas = ExtResource("2_3vag8")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ke3q"]
+atlas = ExtResource("2_3vag8")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ba6qe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bmtx4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0s480")
+}],
+"loop": true,
+"name": &"fallen",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_se8l3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ke3q")
+}],
+"loop": true,
+"name": &"shaking",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sybqi"]
+size = Vector2(14, 1)
+
+[node name="TimedPlatform" type="AnimatableBody2D" unique_id=990812647 node_paths=PackedStringArray("collision_shape") groups=["movable_object"]]
+script = ExtResource("1_0wi40")
+collision_shape = NodePath("TimedPlatformCollision")
+
+[node name="TimedPlatformCollision" type="CollisionShape2D" parent="." unique_id=1183152094]
+position = Vector2(0, 7.5)
+shape = SubResource("RectangleShape2D_lvkxp")
+one_way_collision = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=899836780]
+sprite_frames = SubResource("SpriteFrames_ba6qe")
+animation = &"fallen"
+autoplay = "default"
+
+[node name="DeactivationTimer" type="Timer" parent="." unique_id=1535478930]
+wait_time = 2.0
+one_shot = true
+
+[node name="ReactivationTimer" type="Timer" parent="." unique_id=201928467]
+wait_time = 5.0
+one_shot = true
+
+[node name="TimedPlatformPlayerDetection" type="Area2D" parent="." unique_id=830980645 node_paths=PackedStringArray("platform_sprite", "deactivation_timer", "reactivation_timer")]
+script = ExtResource("3_fqnns")
+platform_sprite = NodePath("../AnimatedSprite2D")
+deactivation_timer = NodePath("../DeactivationTimer")
+reactivation_timer = NodePath("../ReactivationTimer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TimedPlatformPlayerDetection" unique_id=1367625968]
+position = Vector2(0, 6.5)
+shape = SubResource("RectangleShape2D_sybqi")
+
+[connection signal="timeout" from="DeactivationTimer" to="." method="_on_deactivation_timer_timeout"]
+[connection signal="timeout" from="DeactivationTimer" to="TimedPlatformPlayerDetection" method="_on_deactivation_timer_timeout"]
+[connection signal="timeout" from="ReactivationTimer" to="." method="_on_reactivation_timer_timeout"]
+[connection signal="timeout" from="ReactivationTimer" to="TimedPlatformPlayerDetection" method="_on_reactivation_timer_timeout"]
+[connection signal="body_entered" from="TimedPlatformPlayerDetection" to="TimedPlatformPlayerDetection" method="_on_body_entered"]

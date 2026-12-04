@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ch6kx6u3wylj2"]
 
 [ext_resource type="Texture2D" uid="uid://ndreiopjmt6w" path="res://Assets/Level Elements/Interactables/Vase.png" id="1_nyui6"]
-[ext_resource type="Script" uid="uid://c4bgnaplh3j68" path="res://Scripts/vase_hurtbox.gd" id="2_8sobv"]
-[ext_resource type="PackedScene" uid="uid://dw2ee6rywbdm4" path="res://Scenes/Level Elements/healing_orb.tscn" id="3_8sobv"]
+[ext_resource type="Script" uid="uid://c4bgnaplh3j68" path="res://Scripts/Level Elements Scripts/Interactables Scripts/vase_hurtbox.gd" id="2_8sobv"]
+[ext_resource type="PackedScene" uid="uid://dw2ee6rywbdm4" path="res://Scenes/Level Elements/Collectibles/healing_orb.tscn" id="3_8sobv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dkl8g"]
 size = Vector2(10, 14)

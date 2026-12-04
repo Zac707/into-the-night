@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://e5si1uhdi5tv"]
 
 [ext_resource type="Script" uid="uid://b0p8xkarp2jqr" path="res://Scripts/Player Scripts/player_test.gd" id="1_mnirw"]
-[ext_resource type="PackedScene" uid="uid://dw0p11nvbd1vu" path="res://Scenes/Level Elements/hook_test.tscn" id="3_psp7o"]
+[ext_resource type="PackedScene" uid="uid://dw0p11nvbd1vu" path="res://Scenes/outdated/hook_test.tscn" id="3_psp7o"]
 [ext_resource type="Texture2D" uid="uid://cckv1caebjxmp" path="res://Assets/Player/Main_Char_both_sides-Sheet.png" id="3_qki6r"]
-[ext_resource type="Shader" uid="uid://einyn882iqaa" path="res://Scripts/hurt.gdshader" id="3_tvrp7"]
+[ext_resource type="Shader" uid="uid://einyn882iqaa" path="res://Scripts/Shaders/hurt.gdshader" id="3_tvrp7"]
 [ext_resource type="Script" uid="uid://dw8iif45yptk" path="res://Scripts/Player Scripts/pivot.gd" id="3_wln50"]
 [ext_resource type="Script" uid="uid://ccirysva1gbnx" path="res://Scripts/Player Scripts/state_machine.gd" id="5_wln50"]
 [ext_resource type="Script" uid="uid://bqe1mfvswyh1g" path="res://Scripts/Player Scripts/Player States/player_idle.gd" id="6_lbtjm"]
@@ -1165,6 +1165,7 @@ _data = {
 }
 
 [node name="Player" type="CharacterBody2D" unique_id=399473781 node_paths=PackedStringArray("attack_component", "health_component", "animation_player", "wall_check_right", "wall_check_left", "hurtbox", "sprite") groups=["Player"]]
+z_index = 1
 script = ExtResource("1_mnirw")
 fling_decay_curve = SubResource("Curve_0asfq")
 attack_component = NodePath("PlayerComponents/AttackComponentPlayer")

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bgd0euao4xg8l" path="res://Scripts/Enemy Scripts/Imp/imp.gd" id="1_2ausw"]
 [ext_resource type="Texture2D" uid="uid://v7cdx2epxfol" path="res://Assets/Enemies/gargoyle_walking-Sheet.png" id="1_4ovcb"]
-[ext_resource type="Shader" uid="uid://uj5pru8gaaa1" path="res://Scripts/no_invincibility_hurt.gdshader" id="2_g2m3t"]
+[ext_resource type="Shader" uid="uid://uj5pru8gaaa1" path="res://Scripts/Shaders/no_invincibility_hurt.gdshader" id="2_g2m3t"]
 [ext_resource type="Script" uid="uid://d018e1b2h6cc" path="res://Scripts/Enemy Scripts/health_component_enemy.gd" id="2_wsvxx"]
 [ext_resource type="Script" uid="uid://4gqc6533bnxl" path="res://Scripts/Enemy Scripts/contact_hitbox.gd" id="3_ob1e4"]
 [ext_resource type="Script" uid="uid://b21n56p3tafjr" path="res://Scripts/Enemy Scripts/Imp/state_machine_imp.gd" id="4_g2m3t"]

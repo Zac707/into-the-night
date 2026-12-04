@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dsqi36gxomcbu"]
 
-[ext_resource type="Script" uid="uid://c255upj1u78vm" path="res://Scripts/lican_score.gd" id="1_pwfgg"]
+[ext_resource type="Script" uid="uid://c255upj1u78vm" path="res://Scripts/Camera & UI/lican_score.gd" id="1_pwfgg"]
 [ext_resource type="Texture2D" uid="uid://bjg78j5dldshg" path="res://Assets/Outdated/collectable.png" id="2_ihspk"]
 [ext_resource type="Texture2D" uid="uid://cecfpm2lc4v6i" path="res://Assets/Level Elements/Collectibles/collectible_small.png" id="2_mun0s"]
 [ext_resource type="FontFile" uid="uid://bqwuooijs7kkr" path="res://Assets/Fonts/alagard.ttf" id="3_ihspk"]

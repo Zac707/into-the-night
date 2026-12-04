@@ -2,21 +2,21 @@
 
 [ext_resource type="PackedScene" uid="uid://e5si1uhdi5tv" path="res://Scenes/Player/player_test.tscn" id="2_sasra"]
 [ext_resource type="Texture2D" uid="uid://h0kulcf6uu6a" path="res://icon.svg" id="3_sasra"]
-[ext_resource type="Script" uid="uid://couknjkkg81o5" path="res://Scripts/camera_manager.gd" id="5_rdbpf"]
-[ext_resource type="Script" uid="uid://drb20mh2p308q" path="res://Scripts/camera_bounds.gd" id="6_x033f"]
-[ext_resource type="Script" uid="uid://p0cjno0rknc6" path="res://Scripts/camera_box.gd" id="7_oho3u"]
+[ext_resource type="Script" uid="uid://couknjkkg81o5" path="res://Scripts/Camera & UI/camera_manager.gd" id="5_rdbpf"]
+[ext_resource type="Script" uid="uid://drb20mh2p308q" path="res://Scripts/Camera & UI/camera_bounds.gd" id="6_x033f"]
+[ext_resource type="Script" uid="uid://p0cjno0rknc6" path="res://Scripts/Camera & UI/camera_box.gd" id="7_oho3u"]
 [ext_resource type="PackedScene" uid="uid://br6g7nsnagpqo" path="res://Scenes/GUI/UI.tscn" id="9_yglu3"]
 [ext_resource type="PackedScene" uid="uid://betmwkhlk23vr" path="res://Scenes/Enemies/shieldhand.tscn" id="11_4blnk"]
-[ext_resource type="PackedScene" uid="uid://cn8qusvp0tmi2" path="res://Scenes/Level Elements/parallax_background.tscn" id="11_bwjpn"]
-[ext_resource type="PackedScene" uid="uid://bpywgmqlvm3f0" path="res://Scenes/Level Elements/lican.tscn" id="11_ibmi3"]
+[ext_resource type="PackedScene" uid="uid://cn8qusvp0tmi2" path="res://Scenes/Level Elements/Visuals/parallax_background.tscn" id="11_bwjpn"]
+[ext_resource type="PackedScene" uid="uid://bpywgmqlvm3f0" path="res://Scenes/Level Elements/Collectibles/lican.tscn" id="11_ibmi3"]
 [ext_resource type="PackedScene" uid="uid://c6nl1miln2rti" path="res://Scenes/Enemies/imp.tscn" id="11_tnimv"]
-[ext_resource type="Script" uid="uid://hsvc43sf0ked" path="res://Scripts/killbox.gd" id="12_4blnk"]
-[ext_resource type="PackedScene" uid="uid://dyhcp7iky6fp3" path="res://Scenes/Level Elements/grapple_point.tscn" id="12_ibmi3"]
+[ext_resource type="Script" uid="uid://hsvc43sf0ked" path="res://Scripts/Level Elements Scripts/Hazards Scripts/killbox.gd" id="12_4blnk"]
+[ext_resource type="PackedScene" uid="uid://dyhcp7iky6fp3" path="res://Scenes/Level Elements/Interactables/grapple_point.tscn" id="12_ibmi3"]
 [ext_resource type="Script" uid="uid://dh0ss2478cckn" path="res://Scripts/respawn_point.gd" id="13_tnimv"]
-[ext_resource type="PackedScene" uid="uid://ch6kx6u3wylj2" path="res://Scenes/Level Elements/vase.tscn" id="14_tnimv"]
-[ext_resource type="PackedScene" uid="uid://by03lv4rsdh0p" path="res://Scenes/Level Elements/star.tscn" id="15_4qg1e"]
-[ext_resource type="PackedScene" uid="uid://cc0wrwoi4sj3l" path="res://Scenes/Level Elements/pulley.tscn" id="16_dhrl2"]
-[ext_resource type="PackedScene" uid="uid://d2fk4pyyey6bv" path="res://Scenes/Level Elements/round_spikes.tscn" id="17_i0miu"]
+[ext_resource type="PackedScene" uid="uid://ch6kx6u3wylj2" path="res://Scenes/Level Elements/Interactables/vase.tscn" id="14_tnimv"]
+[ext_resource type="PackedScene" uid="uid://by03lv4rsdh0p" path="res://Scenes/Level Elements/Collectibles/star.tscn" id="15_4qg1e"]
+[ext_resource type="PackedScene" uid="uid://cc0wrwoi4sj3l" path="res://Scenes/Level Elements/Interactables/pulley.tscn" id="16_dhrl2"]
+[ext_resource type="PackedScene" uid="uid://bbaor6y0et8wj" path="res://Scenes/Level Elements/Interactables/timed_platform.tscn" id="18_i0miu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_coq8p"]
 texture = ExtResource("3_sasra")
@@ -689,8 +689,7 @@ texture = ExtResource("3_sasra")
 [node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
 position = Vector2(-406, -123)
 
-[node name="RoundSpikes" parent="Pulley" unique_id=1556184064 instance=ExtResource("17_i0miu")]
-position = Vector2(36, 30)
+[node name="TimedPlatform" parent="Pulley" unique_id=990812647 instance=ExtResource("18_i0miu")]
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]
