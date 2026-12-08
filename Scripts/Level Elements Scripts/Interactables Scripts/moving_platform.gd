@@ -1,6 +1,7 @@
 @tool
 extends AnimatableBody2D
 
+
 const TILE := 16
 
 @export var left_tex: Texture2D
