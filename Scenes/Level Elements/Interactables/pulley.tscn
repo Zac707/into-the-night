@@ -7,7 +7,7 @@
 
 [sub_resource type="Curve2D" id="Curve2D_mfbpm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 30, 93, 0, 0, 0, 0, 88, 93, 0, 0, 0, 0, 88, 64, 0, 0, 0, 0, 141, 64)
+"points": PackedVector2Array(0, 0, 0, 0, 30, 89, 0, 0, 0, 0, 88, 89, 0, 0, 0, 0, 88, 64, 0, 0, 0, 0, 141, 64)
 }
 point_count = 4
 
@@ -17,7 +17,7 @@ script = ExtResource("1_rv4dv")
 follow = NodePath("PathFollow2D")
 
 [node name="PulleyVisual" type="Line2D" parent="." unique_id=1398553495 node_paths=PackedStringArray("path")]
-points = PackedVector2Array(30, 93, 88, 93, 88, 64, 141, 64)
+points = PackedVector2Array(30, 89, 88, 89, 88, 64, 141, 64)
 width = 16.0
 texture = ExtResource("2_g144a")
 texture_mode = 1
@@ -26,4 +26,5 @@ path = NodePath("..")
 wheel = ExtResource("4_o4fr4")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="." unique_id=1793025430]
-position = Vector2(36, 30)
+position = Vector2(30, 89)
+rotates = false

@@ -1,28 +1,51 @@
 [gd_scene format=3 uid="uid://buxy3c4nntyc6"]
 
 [ext_resource type="Script" uid="uid://nmx6bcssfyvq" path="res://Scripts/Level Elements Scripts/Hazards Scripts/spear_head.gd" id="1_e58uf"]
+[ext_resource type="Script" uid="uid://cv8btoy783o6g" path="res://Scripts/Level Elements Scripts/Hazards Scripts/spear_base.gd" id="1_irila"]
+[ext_resource type="Texture2D" uid="uid://djd436athe5qw" path="res://Assets/Level Elements/Hazards/spear_base.png" id="1_ueoee"]
 [ext_resource type="Texture2D" uid="uid://c614cia0fkube" path="res://Assets/Level Elements/Hazards/spear_head.png" id="2_ueoee"]
+[ext_resource type="Texture2D" uid="uid://bqkbjlqe8y2km" path="res://Assets/Level Elements/Hazards/spear_body.png" id="5_1kujt"]
 
-[node name="SpearHead" type="AnimatableBody2D" unique_id=1933702849 node_paths=PackedStringArray("activation_timer", "deactivation_timer")]
-script = ExtResource("1_e58uf")
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_irila"]
+size = Vector2(26, 6)
+
+[node name="SpearBase" type="AnimatableBody2D" unique_id=170004191 node_paths=PackedStringArray("spear_head") groups=["movable_object"]]
+sync_to_physics = false
+script = ExtResource("1_irila")
 orientation = Vector2(1, 0)
+spear_head = NodePath("SpearHead")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1095451291]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_irila")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=603852476]
+texture = ExtResource("1_ueoee")
+
+[node name="SpearHead" type="Area2D" parent="." unique_id=165467586 node_paths=PackedStringArray("activation_timer", "deactivation_timer") groups=["attack_area", "bouncing_object"]]
+position = Vector2(0, -21)
+script = ExtResource("1_e58uf")
 activation_timer = NodePath("ActivationTimer")
 deactivation_timer = NodePath("DeactivationTimer")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1926765474]
-polygon = PackedVector2Array(-15, 14, 15, 14, 0, -16)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SpearHead" unique_id=818370076]
+polygon = PackedVector2Array(15, 14, 0, -16, -15, 14, 0, 16)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=676070841]
+[node name="Sprite2D" type="Sprite2D" parent="SpearHead" unique_id=676070841]
 texture = ExtResource("2_ueoee")
 
-[node name="Line2D" type="Line2D" parent="." unique_id=1746188287]
+[node name="Line2D" type="Line2D" parent="SpearHead" unique_id=1746188287]
+points = PackedVector2Array(0, 16, 0, 17)
+width = 8.0
+texture = ExtResource("5_1kujt")
+texture_mode = 1
 
-[node name="ActivationTimer" type="Timer" parent="." unique_id=1564435635]
+[node name="ActivationTimer" type="Timer" parent="SpearHead" unique_id=1564435635]
 wait_time = 3.0
 one_shot = true
 
-[node name="DeactivationTimer" type="Timer" parent="." unique_id=1853709650]
+[node name="DeactivationTimer" type="Timer" parent="SpearHead" unique_id=1853709650]
 one_shot = true
 
-[connection signal="timeout" from="ActivationTimer" to="." method="_on_activation_timer_timeout"]
-[connection signal="timeout" from="DeactivationTimer" to="." method="_on_deactivation_timer_timeout"]
+[connection signal="timeout" from="SpearHead/ActivationTimer" to="SpearHead" method="_on_activation_timer_timeout"]
+[connection signal="timeout" from="SpearHead/DeactivationTimer" to="SpearHead" method="_on_deactivation_timer_timeout"]
