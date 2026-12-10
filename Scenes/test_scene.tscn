@@ -689,9 +689,9 @@ texture = ExtResource("3_sasra")
 [node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
 position = Vector2(-407, -82)
 
-[node name="SpearBase" parent="Pulley" unique_id=170004191 instance=ExtResource("18_6bfml")]
-position = Vector2(465.36588, 149.99896)
-orientation = Vector2(-1, 0)
+[node name="SpearBase" parent="." unique_id=170004191 instance=ExtResource("18_6bfml")]
+position = Vector2(-238, 21)
+orientation = Vector2(0, -1)
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]

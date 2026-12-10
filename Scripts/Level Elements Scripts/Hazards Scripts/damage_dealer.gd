@@ -7,7 +7,7 @@ var attacked_area: Area2D
 func _on_area_entered(area: Area2D) -> void:
 	if area.has_method("get_player_damage"):
 		attacked_area = area
-		deal_damage(area)
+		deal_damage(attacked_area)
 
 
 func deal_damage(area: Area2D) -> void:
