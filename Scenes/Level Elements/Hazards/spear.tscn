@@ -14,7 +14,7 @@ size = Vector2(26, 6)
 [node name="SpearBase" type="AnimatableBody2D" unique_id=170004191 node_paths=PackedStringArray("spear_head") groups=["movable_object"]]
 sync_to_physics = false
 script = ExtResource("1_irila")
-orientation = Vector2(1, 0)
+orientation = Vector2(0, 1)
 spear_head = NodePath("SpearHead")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1095451291]

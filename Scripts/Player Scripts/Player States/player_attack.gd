@@ -46,13 +46,17 @@ func enter():
 
 func exit():
 	bounce_executed = false
-	player.attack_component.position = Vector2(0, 0)
-	player.attack_component.rotation = 0
+	for child in player.attack_component.get_children():
+		if child is CollisionShape2D:
+			child.disabled = true
+			child.position = Vector2(0.0, 0.0)
+			child.scale = Vector2(1.0, 1.0)
 	is_airborne = false
 	attacked_areas.clear()
 	chosen_effect = []
 	effect_allowed = false
 	player.bouncing = false
+	
 
 
 func update(_delta: float):

@@ -6,15 +6,10 @@
 [ext_resource type="Script" uid="uid://drb20mh2p308q" path="res://Scripts/Camera & UI/camera_bounds.gd" id="6_x033f"]
 [ext_resource type="Script" uid="uid://p0cjno0rknc6" path="res://Scripts/Camera & UI/camera_box.gd" id="7_oho3u"]
 [ext_resource type="PackedScene" uid="uid://br6g7nsnagpqo" path="res://Scenes/GUI/UI.tscn" id="9_yglu3"]
-[ext_resource type="PackedScene" uid="uid://betmwkhlk23vr" path="res://Scenes/Enemies/shieldhand.tscn" id="11_4blnk"]
+[ext_resource type="PackedScene" uid="uid://ellb3hits3lk" path="res://Scenes/Level Elements/Interactables/lantern.tscn" id="10_ibmi3"]
 [ext_resource type="PackedScene" uid="uid://cn8qusvp0tmi2" path="res://Scenes/Level Elements/Visuals/parallax_background.tscn" id="11_bwjpn"]
-[ext_resource type="PackedScene" uid="uid://bpywgmqlvm3f0" path="res://Scenes/Level Elements/Collectibles/lican.tscn" id="11_ibmi3"]
-[ext_resource type="PackedScene" uid="uid://c6nl1miln2rti" path="res://Scenes/Enemies/imp.tscn" id="11_tnimv"]
 [ext_resource type="Script" uid="uid://hsvc43sf0ked" path="res://Scripts/Level Elements Scripts/Hazards Scripts/killbox.gd" id="12_4blnk"]
-[ext_resource type="PackedScene" uid="uid://dyhcp7iky6fp3" path="res://Scenes/Level Elements/Interactables/grapple_point.tscn" id="12_ibmi3"]
 [ext_resource type="Script" uid="uid://dh0ss2478cckn" path="res://Scripts/respawn_point.gd" id="13_tnimv"]
-[ext_resource type="PackedScene" uid="uid://ch6kx6u3wylj2" path="res://Scenes/Level Elements/Interactables/vase.tscn" id="14_tnimv"]
-[ext_resource type="PackedScene" uid="uid://by03lv4rsdh0p" path="res://Scenes/Level Elements/Collectibles/star.tscn" id="15_4qg1e"]
 [ext_resource type="PackedScene" uid="uid://cc0wrwoi4sj3l" path="res://Scenes/Level Elements/Interactables/pulley.tscn" id="16_dhrl2"]
 [ext_resource type="PackedScene" uid="uid://buxy3c4nntyc6" path="res://Scenes/Level Elements/Hazards/spear.tscn" id="18_6bfml"]
 
@@ -547,9 +542,6 @@ size = Vector2(29, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dhrl2"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_040rt"]
-size = Vector2(133.5, 126)
-
 [node name="Node2D" type="Node2D" unique_id=1221631049]
 
 [node name="CharacterBody2D" parent="." unique_id=399473781 instance=ExtResource("2_sasra")]
@@ -560,6 +552,7 @@ tile_map_data = PackedByteArray("AAAIAAUAAQABAAEAAAAJAAUAAQABAAEAAAAKAAUAAQABAAE
 tile_set = SubResource("TileSet_2nij2")
 
 [node name="CameraManager" type="Node2D" parent="." unique_id=139159229 node_paths=PackedStringArray("camera_boxes")]
+visible = false
 script = ExtResource("5_rdbpf")
 camera_boxes = [NodePath("CameraBox2"), NodePath("CameraBox1")]
 
@@ -618,12 +611,6 @@ position = Vector2(0, -200)
 
 [node name="Control" parent="CanvasLayer" unique_id=1460692423 instance=ExtResource("9_yglu3")]
 
-[node name="Lican" parent="." unique_id=1465055370 instance=ExtResource("11_ibmi3")]
-position = Vector2(79, 12)
-
-[node name="Lican2" parent="." unique_id=1503856472 instance=ExtResource("11_ibmi3")]
-position = Vector2(40, 11)
-
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1208353625]
 layer = -1
 visible = false
@@ -631,15 +618,6 @@ follow_viewport_enabled = true
 
 [node name="Node2D" parent="CanvasLayer2" unique_id=1264724766 instance=ExtResource("11_bwjpn")]
 position = Vector2(-101, -38)
-
-[node name="Shieldhand" parent="." unique_id=822517851 instance=ExtResource("11_4blnk")]
-position = Vector2(160, -1)
-
-[node name="GrapplePoint" parent="." unique_id=72392717 instance=ExtResource("12_ibmi3")]
-position = Vector2(-98, -14)
-
-[node name="Imp" parent="." unique_id=1331458036 instance=ExtResource("11_tnimv")]
-position = Vector2(16, 16)
 
 [node name="RespawnManager" type="Node2D" parent="." unique_id=1332851169]
 
@@ -671,27 +649,14 @@ script = ExtResource("13_tnimv")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RespawnManager/RespawnPoint2" unique_id=1472703342]
 shape = SubResource("RectangleShape2D_dhrl2")
 
-[node name="Vase" parent="." unique_id=1750708654 instance=ExtResource("14_tnimv")]
-position = Vector2(-44, 12)
-
-[node name="Star" parent="." unique_id=1122452316 instance=ExtResource("15_4qg1e")]
-position = Vector2(-73, -4)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=672901240]
-position = Vector2(-85, 247)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=168366538]
-shape = SubResource("RectangleShape2D_040rt")
-
-[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1218008076]
-texture = ExtResource("3_sasra")
+[node name="Lantern" parent="." unique_id=1930999839 groups=["bouncing_object"] instance=ExtResource("10_ibmi3")]
+position = Vector2(-316, -11)
 
 [node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
-position = Vector2(-407, -82)
+position = Vector2(-309, -23)
 
-[node name="SpearBase" parent="." unique_id=170004191 instance=ExtResource("18_6bfml")]
-position = Vector2(-238, 21)
-orientation = Vector2(0, -1)
+[node name="SpearBase" parent="Pulley" unique_id=170004191 instance=ExtResource("18_6bfml")]
+orientation = Vector2(0, 1)
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dr7w0n6swxdpg"]
+
+[ext_resource type="Script" uid="uid://dy1dit3mjqbsr" path="res://Scripts/Enemy Scripts/spitter_projectile.gd" id="1_aaqcf"]
+[ext_resource type="Texture2D" uid="uid://bw8it4fjayn83" path="res://Assets/Enemies/spitter_projectile.png" id="2_cmvjn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sngv8"]
+radius = 2.0
+height = 8.0
+
+[node name="SpitterProjectile" type="Area2D" unique_id=373992646]
+script = ExtResource("1_aaqcf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=715699892]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_sngv8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=4873283]
+texture = ExtResource("2_cmvjn")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

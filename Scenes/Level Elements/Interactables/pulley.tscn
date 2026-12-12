@@ -7,7 +7,7 @@
 
 [sub_resource type="Curve2D" id="Curve2D_mfbpm"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 30, 89, 0, 0, 0, 0, 88, 89, 0, 0, 0, 0, 88, 64, 0, 0, 0, 0, 141, 64)
+"points": PackedVector2Array(0, 0, 0, 0, -17, -2, 0, 0, 0, 0, 56, -2, 0, 0, 0, 0, 56, 27, 0, 0, 0, 0, 130, 27)
 }
 point_count = 4
 
@@ -17,7 +17,7 @@ script = ExtResource("1_rv4dv")
 follow = NodePath("PathFollow2D")
 
 [node name="PulleyVisual" type="Line2D" parent="." unique_id=1398553495 node_paths=PackedStringArray("path")]
-points = PackedVector2Array(30, 89, 88, 89, 88, 64, 141, 64)
+points = PackedVector2Array(-17, -2, 56, -2, 56, 27, 130, 27)
 width = 16.0
 texture = ExtResource("2_g144a")
 texture_mode = 1

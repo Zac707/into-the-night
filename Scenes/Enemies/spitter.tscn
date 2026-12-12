@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://dmv8jlb4bejrl"]
+
+[ext_resource type="Script" uid="uid://cissarpxrx1gr" path="res://Scripts/Enemy Scripts/spitter.gd" id="1_ru1os"]
+[ext_resource type="PackedScene" uid="uid://dr7w0n6swxdpg" path="res://Scenes/Enemies/spitter_projectile.tscn" id="2_0j851"]
+[ext_resource type="Texture2D" uid="uid://dejsrv7qwb8wp" path="res://Assets/Enemies/Spitter-Sheet.png" id="2_ut52x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0j851"]
+size = Vector2(7, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2n02b"]
+atlas = ExtResource("2_ut52x")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_06gn4"]
+atlas = ExtResource("2_ut52x")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pn5wb"]
+atlas = ExtResource("2_ut52x")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kuf2v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2n02b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_06gn4")
+}],
+"loop": false,
+"name": &"activated",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pn5wb")
+}],
+"loop": true,
+"name": &"deactivated",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eu11u"]
+size = Vector2(127, 18)
+
+[node name="Spitter" type="StaticBody2D" unique_id=405570602 node_paths=PackedStringArray("sprite", "reload_timer") groups=["bouncing_object", "movable_object"]]
+script = ExtResource("1_ru1os")
+direction = Vector2(1, 0)
+sprite = NodePath("AnimatedSprite2D")
+projectile = ExtResource("2_0j851")
+projectile_offset = 10
+reload_timer = NodePath("ReloadTimer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=862096406]
+position = Vector2(-0.5, -2)
+shape = SubResource("RectangleShape2D_0j851")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=564408793]
+position = Vector2(0, -1)
+sprite_frames = SubResource("SpriteFrames_kuf2v")
+animation = &"activated"
+autoplay = "deactivated"
+frame = 1
+frame_progress = 1.0
+
+[node name="ActivationArea" type="Area2D" parent="." unique_id=1289029687]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ActivationArea" unique_id=997491291]
+position = Vector2(66.5, -2)
+shape = SubResource("RectangleShape2D_eu11u")
+
+[node name="ReloadTimer" type="Timer" parent="." unique_id=1102279885]
+wait_time = 1.2999999999999998
+one_shot = true
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="ActivationArea" to="." method="_on_activation_area_body_entered"]
+[connection signal="body_exited" from="ActivationArea" to="." method="_on_activation_area_body_exited"]
+[connection signal="timeout" from="ReloadTimer" to="." method="_on_reload_timer_timeout"]
