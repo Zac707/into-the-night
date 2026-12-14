@@ -6,6 +6,7 @@ extends StaticBody2D
 @export var projectile: PackedScene
 @export var projectile_offset: int 
 @export var reload_timer: Timer
+@export var pulley_progress: float
 
 var spitter_activated: bool = false
 

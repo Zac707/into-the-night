@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://dyhcp7iky6fp3"]
 
+[ext_resource type="Script" uid="uid://bq1goc4vr23g5" path="res://Scripts/Level Elements Scripts/Interactables Scripts/grapple_point.gd" id="1_4ic5h"]
 [ext_resource type="Texture2D" uid="uid://da20ga1jhfy4c" path="res://Assets/Level Elements/Interactables/grapple_point_unloaded.png" id="1_l16t8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q1i3s"]
 size = Vector2(13, 14)
 
-[node name="GrapplePoint" type="Node2D" unique_id=72392717]
+[node name="GrapplePoint" type="Node2D" unique_id=72392717 groups=["movable_object"]]
+script = ExtResource("1_4ic5h")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=536127428]
 texture = ExtResource("1_l16t8")

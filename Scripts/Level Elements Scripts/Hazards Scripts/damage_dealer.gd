@@ -1,6 +1,8 @@
 extends Node
 
 
+@export var pulley_progress: float
+
 var attacked_area: Area2D
 
 

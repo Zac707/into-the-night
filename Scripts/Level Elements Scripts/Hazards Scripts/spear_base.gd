@@ -5,6 +5,7 @@ const SPRITE_FORWARD := Vector2.UP
 
 @export var orientation: Vector2
 @export var spear_head: Area2D
+@export var pulley_progress: float
 
 
 func _ready() -> void:

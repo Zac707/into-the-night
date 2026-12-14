@@ -9,9 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://ellb3hits3lk" path="res://Scenes/Level Elements/Interactables/lantern.tscn" id="10_ibmi3"]
 [ext_resource type="PackedScene" uid="uid://cn8qusvp0tmi2" path="res://Scenes/Level Elements/Visuals/parallax_background.tscn" id="11_bwjpn"]
 [ext_resource type="Script" uid="uid://hsvc43sf0ked" path="res://Scripts/Level Elements Scripts/Hazards Scripts/killbox.gd" id="12_4blnk"]
+[ext_resource type="PackedScene" uid="uid://d2fk4pyyey6bv" path="res://Scenes/Level Elements/Hazards/round_spikes.tscn" id="12_ibmi3"]
+[ext_resource type="PackedScene" uid="uid://dyhcp7iky6fp3" path="res://Scenes/Level Elements/Interactables/grapple_point.tscn" id="13_4blnk"]
 [ext_resource type="Script" uid="uid://dh0ss2478cckn" path="res://Scripts/respawn_point.gd" id="13_tnimv"]
 [ext_resource type="PackedScene" uid="uid://cc0wrwoi4sj3l" path="res://Scenes/Level Elements/Interactables/pulley.tscn" id="16_dhrl2"]
-[ext_resource type="PackedScene" uid="uid://buxy3c4nntyc6" path="res://Scenes/Level Elements/Hazards/spear.tscn" id="18_6bfml"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_coq8p"]
 texture = ExtResource("3_sasra")
@@ -653,10 +654,14 @@ shape = SubResource("RectangleShape2D_dhrl2")
 position = Vector2(-316, -11)
 
 [node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
-position = Vector2(-309, -23)
+position = Vector2(-344, -48)
+loop = true
 
-[node name="SpearBase" parent="Pulley" unique_id=170004191 instance=ExtResource("18_6bfml")]
-orientation = Vector2(0, 1)
+[node name="RoundSpikes" parent="Pulley" unique_id=1556184064 instance=ExtResource("12_ibmi3")]
+position = Vector2(56, 27)
+pulley_progress = 0.5
+
+[node name="GrapplePoint" parent="Pulley" unique_id=72392717 instance=ExtResource("13_4blnk")]
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]
