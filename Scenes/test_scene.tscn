@@ -543,6 +543,12 @@ size = Vector2(29, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dhrl2"]
 
+[sub_resource type="Curve2D" id="Curve2D_4blnk"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 622, 123, 0, 0, 0, 0, 622, 208, 0, 0, 0, 0, 590, 208)
+}
+point_count = 3
+
 [node name="Node2D" type="Node2D" unique_id=1221631049]
 
 [node name="CharacterBody2D" parent="." unique_id=399473781 instance=ExtResource("2_sasra")]
@@ -655,13 +661,15 @@ position = Vector2(-316, -11)
 
 [node name="Pulley" parent="." unique_id=931984932 instance=ExtResource("16_dhrl2")]
 position = Vector2(-344, -48)
+curve = SubResource("Curve2D_4blnk")
 loop = true
 
 [node name="RoundSpikes" parent="Pulley" unique_id=1556184064 instance=ExtResource("12_ibmi3")]
-position = Vector2(56, 27)
+position = Vector2(622, 164)
 pulley_progress = 0.5
 
 [node name="GrapplePoint" parent="Pulley" unique_id=72392717 instance=ExtResource("13_4blnk")]
+position = Vector2(622, 123)
 
 [connection signal="body_entered" from="CameraManager/CameraBox1" to="CameraManager/CameraBox1" method="_on_body_entered"]
 [connection signal="body_entered" from="CameraManager/CameraBox2" to="CameraManager/CameraBox2" method="_on_body_entered"]

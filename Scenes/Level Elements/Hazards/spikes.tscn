@@ -15,3 +15,5 @@ shape = SubResource("RectangleShape2D_vd03f")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=671559848]
 texture = ExtResource("2_0bgqd")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

@@ -2,6 +2,7 @@ extends AnimatableBody2D
 
 
 @export var collision_shape: CollisionShape2D
+@export var pulley_progress: float
 
 
 func _on_deactivation_timer_timeout() -> void:

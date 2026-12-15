@@ -49,6 +49,8 @@ func update(_delta: float):
 func physics_update(_delta: float):
 	enemy.velocity.x += current_direction * enemy.move_speed * enemy.acceleration * _delta
 	enemy.velocity.x = clamp(enemy.velocity.x, -enemy.move_speed, enemy.move_speed)
+	if not enemy.is_on_floor():
+		enemy.velocity.y = enemy.move_speed 
 
 
 func evaluate_transitions():
